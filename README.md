@@ -1,5 +1,5 @@
 # Ex.06 Design of a Standard Calculator
-## Date:
+## Date:05-12-2026
 
 ## AIM:
 To design a web application for a standard calculator with minimum five operations using JavaScript.
@@ -40,23 +40,23 @@ Home.html
     <div class="calculator">
         <input type="text" id="t1" disabled>
         <br><br>
-        <button onclick="AC()">AC</button>
         <button onclick="AppendNumber('1')">1</button>
         <button onclick="AppendNumber('2')">2</button>
-        <button onclick="AppendOperator('*')">X</button>
-        <br><br>
         <button onclick="AppendNumber('3')">3</button>
+        <button onclick="AC()">AC</button>
+        <br><br>
         <button onclick="AppendNumber('4')">4</button>
         <button onclick="AppendNumber('5')">5</button>
-        <button onclick="AppendOperator('/')">/</button>
-        <br><br>
         <button onclick="AppendNumber('6')">6</button>
+        <button onclick="AppendOperator('*')">X</button>
+        <br><br>
         <button onclick="AppendNumber('7')">7</button>
         <button onclick="AppendNumber('8')">8</button>
-        <button onclick="AppendOperator('+')">+</button>
-        <br><br>
         <button onclick="AppendNumber('9')">9</button>
+        <button onclick="AppendOperator('/')">/</button>
+        <br><br>
         <button onclick="AppendNumber('0')">0</button>
+        <button onclick="AppendOperator('+')">+</button>
         <button onclick="AppendOperator('-')">-</button>
         <button onclick="result()">=</button>
     </div>
@@ -132,9 +132,10 @@ function result()
 ```
 ## OUTPUT:
 
-![alt text](initial.png)
+![alt text](calculatorweb/calcapp/static/initial.png)
 
-![alt text](output.png)
+
+![alt text](calculatorweb/calcapp/static/output.png)
 
 ## RESULT:
 The program for designing a standard calculator using HTML, CSS and JavaScript is executed successfully.
